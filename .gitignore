@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+metrics.txt
+conf_matrix.png
+
+# DVC
+.dvc/config.local
+
+# Données et modèles suivis par DVC
+/data/
+/models/
